@@ -1,0 +1,23 @@
+# NAME: TikTok
+# 核心域名
+DOMAIN-SUFFIX,tiktok.com
+DOMAIN-SUFFIX,tiktokv.com
+DOMAIN-SUFFIX,tiktokw.us
+DOMAIN-SUFFIX,tiktokv.us
+DOMAIN-SUFFIX,musical.ly
+# CDN / 静态资源
+DOMAIN-SUFFIX,tiktokcdn.com
+DOMAIN-SUFFIX,tiktokcdn-us.com
+DOMAIN-KEYWORD,tiktokcdn
+DOMAIN-SUFFIX,byteoversea.com
+DOMAIN-SUFFIX,byteoversea.net
+DOMAIN-SUFFIX,muscdn.com
+DOMAIN-SUFFIX,ibyteimg.com
+DOMAIN-SUFFIX,byteimg.com
+DOMAIN-SUFFIX,ttwstatic.com
+DOMAIN-SUFFIX,ibytedtos.com
+DOMAIN-SUFFIX,byte-fcdn.com
+# 广告 / 统计 / 登录
+DOMAIN-SUFFIX,ads-tiktok.com
+DOMAIN-SUFFIX,ttads.com
+DOMAIN-SUFFIX,onelink.me
